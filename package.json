@@ -1,0 +1,45 @@
+{
+  "name": "kenya-stock-logos",
+  "version": "1.0.0",
+  "description": "Logos of companies and funds listed on the Nairobi Securities Exchange (NSE)",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "bin": {
+    "kenya-stock-logos": "bin/cli.js"
+  },
+  "files": [
+    "dist/",
+    "lib/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ngnmarket/kenya-stock-logos.git"
+  },
+  "homepage": "https://github.com/ngnmarket/kenya-stock-logos#readme",
+  "bugs": {
+    "url": "https://github.com/ngnmarket/kenya-stock-logos/issues"
+  },
+  "scripts": {
+    "process": "node scripts/process.js",
+    "validate": "node scripts/validate.js",
+    "prepack": "npm run validate"
+  },
+  "keywords": [
+    "kenya",
+    "nairobi-securities-exchange",
+    "nse",
+    "stocks",
+    "logos",
+    "icons"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "sharp": "^0.35.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
